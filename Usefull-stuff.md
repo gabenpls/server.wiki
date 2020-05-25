@@ -13,3 +13,5 @@ name: tony
 ip adress: http://84.201.134.237/
 
 connect command: `ssh tonywtf@84.201.134.237`
+
+gabenpls.com ip 167.172.101.7
